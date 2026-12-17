@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use TUNA9-XRAY or these datasets, please cite this release."
+title: "TUNA9-XRAY v2.0.1: Self-Runnable Unified Gate-Level & Time-Resolved Diagnostic Suite for QuTech Tuna-9"
+version: "2.0.1"
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.25348905"
+url: "https://github.com/Ikaro2023/tuna9-xray"
+authors:
+  - family-names: "Kadlec"
+    given-names: "Robert"
+    affiliation: "Masaryk University, Brno, Czech Republic"
+    orcid: "https://orcid.org/0009-0003-9245-8130"
+license: "MIT"
