@@ -1,7 +1,7 @@
 # QuTech Tuna-9 Cross-Outage Technical Brief (Dec 10–12 vs. Dec 14, 2026)
 
 **Author:** Robert Kadlec (Masaryk University · ORCID: `0009-0003-9245-8130`)  
-**Repository:** https://github.com/Ikaro2023/tuna9-xray  
+**Repository:** https://github.com/kadlecr/tuna9-xray  
 **Zenodo Archives:**
 - Paper #1 (Longitudinal 774-job characterization): https://doi.org/10.5281/zenodo.25218197
 - Paper #3 (Readout co-measurement & multi-neighbor bounds): https://doi.org/10.5281/zenodo.25218331

@@ -75,8 +75,8 @@ All lossless physical QuTech `Tuna-9` histograms (`0%` post-selection, `16,384` 
 
 ## Files in This Repository
 
-- [`tuna9_xray_suite.py`](https://github.com/Ikaro2023/tuna9-xray/blob/main/tuna9_xray_suite.py) — Standalone zero-dependency cQASM 3.0 diagnostic generator & automated health-card analyzer (`v2.0.1`: `34` quick / `70` full jobs; firewall + exact statevector selftest PASS).
-- [`tuna9_realtime_xray.py`](https://github.com/Ikaro2023/tuna9-xray/blob/main/tuna9_realtime_xray.py) — Real-time chronological `raw_data` sentinel (`v2.0.1-M9`: exact $\mathcal{F}_k$ hybrid martingale `E_hybrid` + DFT periodogram scan).
-- [`tuna9_protected_compiler.py`](https://github.com/Ikaro2023/tuna9-xray/blob/main/tuna9_protected_compiler.py) — OpenSquirrel compiler guardrail utility (`v2.0.0`: Zero-`Rz`, `600 ns` ringdown, `(2,4)||(5,7)` serializer, `CZ(4,6)` seam guard, `I_XX` echo, and Clifford single-`X` generator).
-- [`QUTECH_TECHNICAL_BRIEF_20261214.md`](https://github.com/Ikaro2023/tuna9-xray/blob/main/QUTECH_TECHNICAL_BRIEF_20261214.md) — Concise Dec 10–12 vs. Dec 14 per-qubit calibration tables, `10xCZ` vs. `T1 x RO` baseline table, glossary, and targeted hardware questions.
-- [`tuna9_xray_quick_health_card_20261214.json`](https://github.com/Ikaro2023/tuna9-xray/blob/main/tuna9_xray_quick_health_card_20261214.json) — Machine-readable Dec 14, 2026 live quick-profile health card (`Project 891217`, 28 jobs = 458,752 shots).
+- [`tuna9_xray_suite.py`](https://github.com/kadlecr/tuna9-xray/blob/main/tuna9_xray_suite.py) — Standalone zero-dependency cQASM 3.0 diagnostic generator & automated health-card analyzer (`v2.0.1`: `34` quick / `70` full jobs; firewall + exact statevector selftest PASS).
+- [`tuna9_realtime_xray.py`](https://github.com/kadlecr/tuna9-xray/blob/main/tuna9_realtime_xray.py) — Real-time chronological `raw_data` sentinel (`v2.0.1-M9`: exact $\mathcal{F}_k$ hybrid martingale `E_hybrid` + DFT periodogram scan).
+- [`tuna9_protected_compiler.py`](https://github.com/kadlecr/tuna9-xray/blob/main/tuna9_protected_compiler.py) — OpenSquirrel compiler guardrail utility (`v2.0.0`: Zero-`Rz`, `600 ns` ringdown, `(2,4)||(5,7)` serializer, `CZ(4,6)` seam guard, `I_XX` echo, and Clifford single-`X` generator).
+- [`QUTECH_TECHNICAL_BRIEF_20261214.md`](https://github.com/kadlecr/tuna9-xray/blob/main/QUTECH_TECHNICAL_BRIEF_20261214.md) — Concise Dec 10–12 vs. Dec 14 per-qubit calibration tables, `10xCZ` vs. `T1 x RO` baseline table, glossary, and targeted hardware questions.
+- [`tuna9_xray_quick_health_card_20261214.json`](https://github.com/kadlecr/tuna9-xray/blob/main/tuna9_xray_quick_health_card_20261214.json) — Machine-readable Dec 14, 2026 live quick-profile health card (`Project 891217`, 28 jobs = 458,752 shots).
