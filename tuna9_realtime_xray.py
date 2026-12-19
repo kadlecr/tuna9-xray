@@ -4,7 +4,7 @@ tuna9_realtime_xray.py  (TUNA9-XRAY v2.0.0 — Module M9: Time-Resolved Chronolo
 ====================================================================================================
 Standalone, zero-extra-dependency (NumPy only) chronological `raw_data_enabled = True` diagnostic
 generator & analyzer for QuTech Tuna-9 (cQASM 3.0, Quantum Inspire), implementing every validated
-time-resolved method from Preprint #4 (DOI: 10.5281/zenodo.25326225) and the Wave 8 DDRA Frontier Suite:
+time-resolved method from Preprint #4 (DOI: 10.5281/zenodo.25326224) and the Wave 8 DDRA Frontier Suite:
 
   1. Exact Distribution-Free Two-Half Hybrid Nonnegative Martingale (`E_hybrid`):
        Filtration F_k = sigma{x_j, x_{H+j} : 0 <= j < 2k}, F_0 = {empty, Omega}, N = 4M, H = 2M.

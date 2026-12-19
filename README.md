@@ -1,4 +1,4 @@
-# TUNA9-XRAY v2.0.1 — Unified Gate-Level & Time-Resolved QPU Diagnostic Suite for QuTech Tuna-9
+# TUNA9-XRAY v2.0.3 — Unified Gate-Level & Time-Resolved QPU Diagnostic Suite for QuTech Tuna-9
 
 **Author / Origin:** Independent Quantum Hardware Characterization Program (`TUNA9-OMEGA`, >1,400 live jobs / >18.8M shots on QuTech `Tuna-9`, cQASM 3.0; `v1.1.0` live-verified 28/28 + 2/2 on December 14, 2026; `v2.0.1` real-time `raw_data` & compiler passes live-verified across Waves 1–8 on December 17, 2026).  
 **Purpose:** A single, zero-dependency, self-contained gate-level characterization suite that QuTech / Quantum Inspire engineers can execute autonomously on `Tuna-9` (or `QX emulator` / Quantify) to screen readout latches, compiler parity, effective temperature/$T_1$, unaliased detuning, plasmon/$|2\rangle$ stress, mirror & Two-Mirror Pauli interferometry, pulse/flux tails & coupler reload memory, all 24 directed MCM backaction edges, and duration-matched system-level QEC/drift stability.
@@ -49,7 +49,7 @@ All circuits enforce empirical `Tuna-9` hardware and compiler constraints discov
 ## Changelog (`v2.0.1` — December 17, 2026)
 - **Added `tuna9_realtime_xray.py v2.0.1-M9`:** Exact common-filtration $\mathcal{F}_k$ hybrid martingale (`E_hybrid`) + DFT sentinel and 5 live-validated `raw_data` circuits (all-9Q equatorial scan, `5×CZ(1,4)` bare vs. `I_XX`, paired `W8_05`-style consecutive-readout monitor, and `(2,4)||(5,7)` parallel crosstalk check).
 - **Upgraded `tuna9_protected_compiler.py v2.0.0`:** Added `ParallelCZCrosstalkSerializerPass` (`(2,4)||(5,7)` serialization + `(4,7)||(6,8)` warning), `CZ46SeamGuardPass` (`wait(2)`), `RepeatedCZEchoPass` (`I_XX`), and `emit_clifford_single_x_cz_train` (`6/6` exact statevector self-tests `< 1e-12`).
-- **Streamlined `tuna9_xray_suite.py` (`34` quick / `70` full jobs):** Retains `M0_02` checkerboard/bit-order check, `M5_01` pairwise covariances, `M5_04a/b/c` linear 1Q amplitude ladder, `M5_05..09` unpooled native Bell lower bounds, and `M5_10..13` `4×CZ` complex conditional-phase demodulator; moved the separate cross-qubit `±60°` orientation study out of the core suite.
+- **Streamlined `tuna9_xray_suite.py` (`34` quick / `70` full jobs):** Retains `M0_02` checkerboard/bit-order check, `M5_01` pairwise covariances, `M5_04a/b/c` linear 1Q amplitude ladder, `M5_05..09` unpooled native Bell lower bounds, and `M5_10..13` `4×CZ` complex conditional-phase demodulator.
 
 ## Changelog (`v1.1.0` — December 14, 2026)
 - **Strict OpenSquirrel grammar compatibility:** Removed leading `//` comment lines before `version 3.0` and replaced bare `Y q[i]` in `M6_07` with `Rx(pi)` / `Ry(pi)` (all `59/59` generated circuits pass live OpenSquirrel parser rules).
@@ -67,7 +67,7 @@ All lossless physical QuTech `Tuna-9` histograms (`0%` post-selection, `16,384` 
 3. **Paper #5 — Navigating the Passive Stabilization Ceiling (Restless IQP, XY4 Contrast, Compressed GHZ Dirty-Bridge & Lean 4 AQEC Bounds, v1.2.0):**  
    https://doi.org/10.5281/zenodo.25218366
 4. **`TUNA9-XRAY v2.0.1` Software Archive:**  
-   https://doi.org/10.5281/zenodo.25348905 *(all versions Concept DOI: https://doi.org/10.5281/zenodo.25218578)*
+   https://doi.org/10.5281/zenodo.25419903 *(all versions Concept DOI: https://doi.org/10.5281/zenodo.25218578)*
 5. **Preprint #4 — Time-Resolved Diagnostics of Repeated & Parallel CZ Gates (Concept DOI):**  
    https://doi.org/10.5281/zenodo.25326224
 6. **Prior 1Q Handedness Parity Note (`s_X s_Y s_Z = -1` vs. QX Emulator):**  

@@ -26,7 +26,7 @@ v1.1 live-validated upgrades (after 28/28 live run on Tuna-9, Project 891217, 20
 
 Modules covered (M0–M8):
   M0: Readout Health, SPAM & Latch Brackets (Start + End) + Bipartite Checkerboard Crosstalk & Bit-Order Tagger
-  M1: ISA 3-Axis Orientation Parity (s_X s_Y s_Z = ±1), Cross-Qubit ±60° Phase-Immune `W` Probe & Reset Verification
+  M1: ISA 3-Axis Orientation Parity (s_X s_Y s_Z = ±1) & Reset Verification
       (+ optional --include-overlap-regression for Quantify <600 ns measure overlap DEAD-67)
   M2: Effective Temperature (T_eff), Multi-Point T1 & Non-Exponential Intercept + Dirty-Sink Exhaust (N18)
   M3: Chip-Wide Unaliased 2-Time Bipartite Ramsey Detuning, Hahn Echo T2 & Static-ZZ Map

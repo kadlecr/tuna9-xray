@@ -5,7 +5,7 @@ tuna9_protected_compiler.py  (v2.0.0 — December 17, 2026)
 Standalone, open-source Protected Compiler, Parallel-Crosstalk Guard & Clifford CZ-Echo Pass Suite
 for QuTech Tuna-9 (cQASM 3.0, OpenSquirrel / Quantify toolchain), integrating ALL empirical hardware
 findings from Papers #1, #3, #5 (`TUNA9-XRAY v1.2.0`) AND the 87-job Dec 17 Time-Resolved Campaign
-(Preprint #4, DOI: 10.5281/zenodo.25326225 + Wave 8 Frontier Suite):
+(Preprint #4, DOI: 10.5281/zenodo.25326224 + Wave 8 Frontier Suite):
 
   Pass 1: ZeroRzSynthesisPass (DEAD-60, DEAD-97)
           Replaces `Rz(theta)` with barrier-fenced physical `mX90; barrier; Ry(theta); barrier; X90`
